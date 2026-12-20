@@ -1,2 +1,39 @@
-# water-softener-canada-home-guide
-A practical guide to choosing, sizing, installing and maintaining a water softener for a Canadian home.
+# Water Softener Guide for Canadian Homes
+
+Hard water is a familiar problem in many Canadian communities. It can leave white marks on taps and shower screens, make soap and shampoo feel less effective, and gradually build up scale inside kettles, water heaters and other appliances. A water softener can reduce those effects, but choosing the right system takes more than picking the largest model on a shelf. This guide explains what hard water is, how softening works, how to size a system for your household, what to consider before installation, and how to look after the equipment once it is running. It is general information for homeowners, not a substitute for advice from a qualified plumber or water treatment professional who has tested your own supply.
+
+## What makes water hard?
+
+Water is described as hard when it contains relatively high levels of dissolved calcium and magnesium. As rainwater and groundwater move through soil and rock, they can pick up these minerals naturally. The result is not usually a health concern in itself, but it can be a practical nuisance around the home. Hardness is commonly reported in grains per gallon or in milligrams per litre. A simple test kit, a laboratory test, or information from your municipal supplier can give you a starting figure. If your home uses a private well, testing is especially important because hardness may be only one part of the picture. Iron, manganese, sediment, acidity and bacteria can all affect which treatment equipment is suitable, and a softener alone does not make unsafe water safe to drink.
+
+## Signs that softening may help
+
+Common signs of hard water include chalky deposits around taps and shower heads, spots on glassware after washing, stiff or dull laundry, dry-feeling skin and hair, and a film on bath and sink surfaces. You may also notice that you use more soap, shampoo, detergent and cleaning products than expected. Inside the home, scale can coat heating elements and reduce the efficiency of appliances that heat water. None of these signs proves that a softener is necessary, because plumbing age, water pressure, detergent choice and local supply conditions also matter. Even so, when several signs appear together and a test confirms elevated hardness, a properly sized softener is worth investigating.
+
+## How a conventional water softener works
+
+Most whole-home softeners use a process called ion exchange. Water passes through a tank containing small resin beads. The beads attract calcium and magnesium ions and exchange them for sodium or potassium ions, depending on the type of salt used in the system. Over time the resin becomes loaded with hardness minerals and must be regenerated. During regeneration, usually at night, the control valve draws brine from a separate salt tank, washes the resin, rinses the system and refills the brine tank ready for the next cycle. Modern metered valves track household water use and regenerate only when needed, which can save salt and water compared with older timer-based models. A twin-tank system can provide softened water continuously, while a single-tank system may briefly bypass during regeneration.
+
+## Choosing the right size and type
+
+Sizing should start with three facts: the hardness of your water, the number of people in the home, and your typical daily water use. A family that runs several showers, laundry loads and a dishwasher at the same time needs a system with enough flow rate as well as enough capacity between regenerations. An undersized unit may regenerate too often, waste salt and water, and allow hard water through at busy times. An oversized unit is not automatically better, because it costs more upfront and may not regenerate efficiently for a small household. Ask for the capacity in grains, the service flow rate, the expected salt use, the drain requirements and the warranty terms in writing. Also check whether the control valve is metered, whether the system is certified to a recognised standard, and whether replacement parts and servicing are available locally. For further reading on options available in Canada, [discover more](https://watersoftener.ca/) and compare the information with your own test results and household needs.
+
+## Installation considerations
+
+A whole-home softener is normally installed where the main water line enters the house, after the main shut-off valve and before the water heater. Many homeowners keep an outdoor tap and sometimes a kitchen cold tap on unsoftened water. The installer needs space for the resin and brine tanks, access to a suitable drain for regeneration water, and an electrical outlet for the control valve. In colder parts of Canada, the equipment should be protected from freezing, and the installation must follow local plumbing rules and any conditions set by your municipality or well and septic system. A bypass valve is important because it lets you isolate the softener for servicing without shutting off water to the whole home. If you have a septic system, ask whether regeneration discharge is acceptable in your situation. Keep the manuals, record the hardness setting, and photograph the valve settings after installation so that future servicing is easier.
+
+## Running costs and routine maintenance
+
+The main ongoing costs are salt, a modest amount of water and electricity for regeneration, and occasional servicing. Check the salt level every few weeks at first, then settle into a routine based on how quickly your household uses it. Keep the brine tank lid closed, use the type of salt recommended by the manufacturer, and avoid letting the tank run completely empty. If a hard crust or salt bridge forms, follow the manual or ask a service technician rather than forcing the equipment. Clean the brine tank as directed, inspect hoses and fittings for leaks, and test the treated water from time to time to confirm that hardness remains low. Resin does not last forever. Its life depends on water quality, chlorine exposure, iron levels and how heavily the system is used, so ask about expected resin life before you buy.
+
+## Salt-free conditioners and other alternatives
+
+Salt-free conditioners are sometimes marketed as alternatives to conventional softeners. They generally aim to change how hardness minerals behave so that scale is less likely to stick, rather than removing calcium and magnesium through ion exchange. That distinction matters if your goal is measurably soft water for laundry, bathing and appliance protection. Reverse osmosis is different again: it is usually fitted at a single tap for drinking water and is not a whole-home softening solution. Filters can help with sediment, taste or odour, but a basic filter should not be confused with a softener. The right choice depends on your test results, your priorities, your budget and any local rules about discharge or salt use.
+
+## Questions to ask before you buy
+
+Before committing, ask the supplier to explain the sizing calculation, the total installed price, what is included, and what could cost extra. Ask how much salt and water the system should use in a typical month, how loud regeneration will be, where the drain line will run, and what happens during a power cut. Confirm the warranty on the tank, valve and resin separately, because those periods may differ. Finally, agree how success will be checked after installation, ideally with a hardness test at a treated tap. A clear written quotation and a measured test result will help you compare offers fairly and avoid paying for capacity or features your home does not need.
+
+## Final thoughts
+
+A water softener can make everyday tasks easier, reduce visible scale and help protect water-using appliances when hard water is genuinely the problem. The best results come from testing first, sizing carefully, installing to local rules and maintaining the system as directed. Take your time, compare more than one quotation, and keep records of settings and servicing. With that approach, you can choose a system that suits your household rather than simply buying the biggest or cheapest option available.
